@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Command Science Secondary School Girls, Mirnga</title>
+  <meta name="description" content="Command Science Secondary School Girls, Mirnga — Discipline and Knowledge. Located in Biu, Borno State.">
+  <style>
+    :root{
+      --green:#0a7a3f; /* primary green */
+      --green-dark:#065a30;
+      --white:#ffffff;
+      --muted:#6b6b6b;
+      --container:1000px;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;color:#222;background:linear-gradient(180deg,#f7fff9, #fbfff9)}
+    header{background:var(--green);color:var(--white);padding:24px 12px}
+    .wrap{max-width:var(--container);margin:0 auto;padding:0 16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand h1{font-size:20px;margin:0;letter-spacing:0.4px}
+    nav{margin-top:12px}
+    nav ul{list-style:none;padding:0;margin:0;display:flex;gap:10px;flex-wrap:wrap}
+    nav a{color:var(--white);text-decoration:none;padding:8px 12px;border-radius:6px;display:inline-block}
+    nav a:hover{background:rgba(255,255,255,0.08)}
+
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;padding:36px 0}
+    .hero h2{margin:0;font-size:28px}
+    .hero p{margin:6px 0 12px;color:var(--muted)}
+    .btn{display:inline-block;background:var(--white);color:var(--green);padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600}
+
+    main{padding:28px 0}
+    .card{background:#fff;border-radius:12px;padding:16px;box-shadow:0 6px 18px rgba(10,10,10,.06)}
+    .grid{display:grid;gap:16px}
+
+    /* two-column layout */
+    .cols{display:grid;grid-template-columns:1fr 320px;gap:18px}
+
+    .section-title{display:flex;justify-content:space-between;align-items:center}
+    .section-title h3{margin:0}
+
+    /* staff & academics lists */
+    ul.plain{list-style:none;padding:0;margin:0}
+    ul.plain li{padding:10px 0;border-bottom:1px dashed #eee}
+
+    /* gallery */
+    .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+    .gallery img{width:100%;height:110px;object-fit:cover;border-radius:8px;cursor:pointer}
+
+    footer{padding:18px 0;text-align:center;color:var(--muted);font-size:14px}
+
+    /* responsive */
+    @media (max-width:880px){
+      .cols{grid-template-columns:1fr}
+      .hero{padding:18px 0}
+      nav ul{gap:6px}
+    }
+
+    /* contact form */
+    form input,form textarea,form select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6;margin-top:8px}
+    form button{margin-top:10px;background:var(--green-dark);color:var(--white);padding:10px 14px;border-radius:8px;border:0}
+
+    /* floating quick links */
+    .quick{position:fixed;right:14px;bottom:14px;display:flex;flex-direction:column;gap:8px}
+    .quick a{background:var(--green);color:#fff;padding:10px;border-radius:999px;text-decoration:none;box-shadow:0 6px 16px rgba(10,10,10,.12)}
+
+    /* small utilities */
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <div style="width:56px;height:56px;border-radius:8px;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;font-weight:700">CSSS</div>
+        <div>
+          <h1>Command Science Secondary School Girls, Mirnga</h1>
+          <div class="muted">Biu, Borno State — <strong>Discipline and Knowledge</strong></div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#staff">Administration</a></li>
+          <li><a href="#academics">Academics</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="home" class="hero">
+      <div class="card">
+        <h2>Welcome to Command Science Secondary School Girls, Mirnga — A Centre of Discipline and Knowledge</h2>
+        <p class="muted">We are committed to academic excellence, leadership, and moral discipline. Located in Biu, our school provides a safe and nurturing environment for female students to thrive in science and general academics.</p>
+        <p><a class="btn" href="#about">Learn More</a></p>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:18px">
+      <div class="card">
+        <div class="section-title"><h3>About Us / History</h3><div class="muted">Established: <strong>—</strong></div></div>
+        <p class="muted">Command Science Secondary School Girls, Mirnga was founded to provide quality science-focused secondary education to girls in the region. Our mission is to develop disciplined, knowledgeable young women who can contribute meaningfully to society.</p>
+        <p>Core values: Discipline • Excellence • Integrity • Service</p>
+      </div>
+    </section>
+
+    <div class="cols" style="margin-top:18px">
+      <section id="staff">
+        <div class="card">
+          <div class="section-title"><h3>Administration / Staff</h3><small class="muted">Key personnel</small></div>
+          <ul class="plain">
+            <li><strong>Principal:</strong> Mrs. Amina Musa</li>
+            <li><strong>Vice-Principal:</strong> Mr. Ibrahim Yusuf</li>
+            <li><strong>Head of Science Department:</strong> Mrs. Fatima Abdu</li>
+            <li><strong>Head of Mathematics:</strong> Mr. John Paul</li>
+            <li><strong>School Bursar:</strong> Mr. Sani Bako</li>
+          </ul>
+        </div>
+
+        <div style="height:18px"></div>
+
+        <div class="card" id="academics">
+          <div class="section-title"><h3>Academics / Departments</h3><small class="muted">Programs we offer</small></div>
+          <ul class="plain">
+            <li><strong>Science (Physics, Chemistry, Biology)</strong> — Emphasis on lab work and experiments.</li>
+            <li><strong>Mathematics</strong> — Strong focus on problem solving and numeracy.</li>
+            <li><strong>English Language & Literature</strong> — Communication skills & reading comprehension.</li>
+            <li><strong>Social Studies</strong> — History, Civic Education, Geography.</li>
+            <li><strong>Computer Studies</strong> — Basic ICT, word processing, spreadsheets, basic programming.</li>
+          </ul>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card">
+          <h4>Quick Info</h4>
+          <p class="muted"><strong>Address:</strong> Mirnga, Biu LGA, Borno State</p>
+          <p class="muted"><strong>Phone:</strong> +234 800 000 0000</p>
+          <p class="muted"><strong>Email:</strong> info@csssgmirnga.edu.ng</p>
+          <p class="muted"><strong>Term Dates:</strong> Sept — June</p>
+        </div>
+
+        <div style="height:12px"></div>
+
+        <div class="card">
+          <h4>Announcements</h4>
+          <ul class="plain">
+            <li>School assembly: Every Monday — 8:00AM</li>
+            <li>Parent–Teacher meeting: 25th Nov, 2025</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <section id="gallery" style="margin-top:18px">
+      <div class="card">
+        <div class="section-title"><h3>Gallery</h3><a href="#gallery" class="muted">View all</a></div>
+        <div class="gallery" id="galleryGrid">
+          <img src="https://images.unsplash.com/photo-1529101091764-c3526daf38fe?auto=format&fit=crop&w=800&q=60" alt="students">
+          <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=60" alt="science lab">
+          <img src="https://images.unsplash.com/photo-1532619675605-3d8a6b7df2a1?auto=format&fit=crop&w=800&q=60" alt="library">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=60" alt="students outdoor">
+        </div>
+      </div>
+    </section>
+
+    <section id="news" style="margin-top:18px">
+      <div class="card">
+        <div class="section-title"><h3>News / Announcements</h3><a class="muted" href="#news">All posts</a></div>
+        <article style="margin-top:12px">
+          <h4>Inter-house Science Quiz — Results</h4>
+          <p class="muted">Oct 1, 2025 — The Science House won this year's inter-house quiz. Congratulations to participants and coaches.</p>
+        </article>
+        <article style="margin-top:12px">
+          <h4>New ICT Lab Opening</h4>
+          <p class="muted">Aug 10, 2025 — The school inaugurated a new ICT lab to support practical learning in computer studies.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:18px">
+      <div class="card">
+        <div class="section-title"><h3>Contact Us</h3><div class="muted">Get in touch</div></div>
+        <div class="cols" style="grid-template-columns:1fr 320px;gap:18px;margin-top:10px">
+          <div>
+            <form action="mailto:info@csssgmirnga.edu.ng" method="post" enctype="text/plain">
+              <label for="name">Your name</label>
+              <input id="name" name="name" placeholder="Full name" required>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Type your message..." required></textarea>
+              <button type="submit">Send Message</button>
+            </form>
+          </div>
+
+          <aside>
+            <div class="card">
+              <h4>Visit Us</h4>
+              <p class="muted">Mirnga, Biu Local Government Area, Borno State, Nigeria</p>
+              <p class="muted"><strong>Map:</strong> Use Google Maps and search "Mirnga, Biu"</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="card">
+        <p style="margin:0">© Command Science Secondary School Girls, Mirnga • Discipline and Knowledge</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="quick">
+    <a href="#contact" title="Contact">✉</a>
+    <a href="#news" title="News">📰</a>
+  </div>
+
+  <script>
+    // Simple accessibility: add focus outlines for keyboard users
+    document.body.addEventListener('keyup', function(e){ if(e.key === 'Tab') document.body.classList.add('show-focus'); });
+
+    // Gallery: click to open image in new tab (lightweight)
+    document.getElementById('galleryGrid').addEventListener('click', function(e){
+      var t = e.target; if(t.tagName === 'IMG'){ window.open(t.src, '_blank'); }
+    });
+  </script>
+</body>
+</html>
